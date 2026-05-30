@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "cloud-mail",
+  "name": "yyds-cloud-mail",
   "compatibility_date": "2026-05-30",
   "observability": {
     "enabled": true
